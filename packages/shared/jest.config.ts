@@ -23,6 +23,7 @@ const config: Config = {
   coverageDirectory: '<rootDir>/coverage',
   coverageProvider: 'v8',
   verbose: true,
+  watchman: false,
 };
 
 export default config;

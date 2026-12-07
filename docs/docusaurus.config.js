@@ -3,8 +3,9 @@
 
 const path = require("path")
 const webpack = require("webpack")
-const lightCodeTheme = require("prism-react-renderer/themes/github")
-const darkCodeTheme = require("prism-react-renderer/themes/dracula")
+const { themes: prismThemes } = require("prism-react-renderer")
+const lightCodeTheme = prismThemes.github
+const darkCodeTheme = prismThemes.dracula
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -16,7 +17,7 @@ const config = {
   url: "https://johanmic.github.io",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: "/",
+  baseUrl: "/react-email-dnd/",
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.

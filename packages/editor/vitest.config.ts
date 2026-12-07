@@ -14,7 +14,7 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@react-email-dnd/shared': resolve(__dirname, '../shared/src'),
+      '@react-email-dnd/shared': resolve(import.meta.dirname, '../shared/src'),
     },
   },
 });

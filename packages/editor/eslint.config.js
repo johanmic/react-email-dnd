@@ -35,6 +35,12 @@ export default [
       ...reactHooksPlugin.configs.recommended.rules,
       "react/react-in-jsx-scope": "off",
       "react/prop-types": "off",
+      // React Compiler rules added to the recommended preset in
+      // eslint-plugin-react-hooks v7. Surface them without failing lint
+      // until the affected components are refactored.
+      "react-hooks/refs": "warn",
+      "react-hooks/set-state-in-effect": "warn",
+      "react-hooks/static-components": "warn",
     },
   },
   prettierConfig,

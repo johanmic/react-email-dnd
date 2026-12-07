@@ -168,7 +168,7 @@ function ReactEmailGridVisual() {
             <div className="relative flex h-12 w-12 items-center justify-center rounded-lg bg-white/5 text-primary transition-transform group-hover:scale-110 group-hover:bg-primary/10">
               <i className={clsx(comp.icon, "text-2xl")} />
             </div>
-            <span className="relative font-mono text-xs font-medium text-white/60 transition-colors group-hover:text-primary">
+            <span className="relative whitespace-nowrap font-mono text-xs font-medium text-white/60 transition-colors group-hover:text-primary">
               {`<${comp.name} />`}
             </span>
           </a>

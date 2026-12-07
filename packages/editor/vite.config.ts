@@ -21,13 +21,13 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@react-email-dnd/shared': resolve(__dirname, '../shared/src'),
-      '@react-email-dnd/renderer': resolve(__dirname, '../renderer/src'),
+      '@react-email-dnd/shared': resolve(import.meta.dirname, '../shared/src'),
+      '@react-email-dnd/renderer': resolve(import.meta.dirname, '../renderer/src'),
     },
   },
   build: {
     lib: {
-      entry: resolve(__dirname, 'src/index.ts'),
+      entry: resolve(import.meta.dirname, 'src/index.ts'),
       formats: ['es', 'cjs'],
       fileName: (format) => (format === 'es' ? 'index.mjs' : 'index.cjs'),
     },

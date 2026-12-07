@@ -17,9 +17,9 @@
     "type": "git",
     "url": "git+https://github.com/johanmic/react-email-dnd.git"
   },
-  "homepage": "https://github.com/johanmic/react-email-dnd#readme",
+  "homepage": "https://johanmic.github.io/react-email-dnd/",
   "private": true,
-  "packageManager": "pnpm@9",
+  "packageManager": "pnpm@10.34.9",
   "workspaces": [
     "docs",
     "packages/*"
@@ -40,10 +40,10 @@
     "docs:serve": "pnpm --filter react-email-dnd-docs serve"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.29.7",
-    "eslint": "^9.0.0",
-    "tsup": "^8.0.0",
-    "typescript": "^5.6.0",
-    "vitest": "^2.0.0"
+    "@changesets/cli": "^3.1.0",
+    "eslint": "^9.39.5",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
   }
 }

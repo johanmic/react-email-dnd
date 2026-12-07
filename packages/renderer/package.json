@@ -2,7 +2,7 @@
   "name": "@react-email-dnd/renderer",
   "author": "Johan Mickelin",
   "license": "MIT",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Rendering utilities for react-email-dnd documents.",
   "keywords": [
     "react",
@@ -15,7 +15,7 @@
     "url": "git+https://github.com/johanmic/react-email-dnd.git",
     "directory": "packages/renderer"
   },
-  "homepage": "https://dnd.email/docs/packages/renderer/rendering-examples",
+  "homepage": "https://johanmic.github.io/react-email-dnd/docs/packages/renderer/rendering-examples",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
@@ -43,10 +43,10 @@
     "@react-email-dnd/shared": "workspace:^"
   },
   "peerDependencies": {
+    "@react-email/components": ">=0.0.22",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0",
-    "react-email": ">=3.0.0",
-    "@react-email/components": ">=0.0.22"
+    "react-email": ">=3.0.0"
   },
   "peerDependenciesMeta": {
     "react-email": {
@@ -58,11 +58,11 @@
   },
   "devDependencies": {
     "@phosphor-icons/react": "^2.1.10",
-    "@react-email/components": "^0.0.22",
-    "@types/react": "^19.1.16",
-    "react-email": "^3.0.1",
-    "tsup": "^8.0.0",
-    "typescript": "^5.6.0",
-    "vitest": "^2.0.0"
+    "@react-email/components": "^1.0.12",
+    "@types/react": "^19.3.3",
+    "react-email": "^6.11.19",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
   }
 }
