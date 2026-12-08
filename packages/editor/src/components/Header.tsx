@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useEffect, useRef, useLayoutEffect, type ChangeEvent } from 'react';
+import { useState, useMemo, useRef, useLayoutEffect, type ChangeEvent } from 'react';
 import { useCanvasStore } from '../hooks/useCanvasStore';
 import {
   ArrowCounterClockwiseIcon,

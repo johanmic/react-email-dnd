@@ -4,6 +4,8 @@
 
 A drag-and-drop email editor toolkit for React. The editor outputs a JSON schema that the renderer transforms into HTML/React Email components.
 
+📖 **Documentation:** https://johanmic.github.io/react-email-dnd/
+
 ## Packages
 
 | Package                                          | Description                                          |

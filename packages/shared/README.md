@@ -1,6 +1,6 @@
 # @react-email-dnd/shared
 
-Shared JSON schema types, Zod validators, and helper utilities that keep the `@react-email-dnd` **Editor** and **Renderer** in sync. As highlighted in the [docs overview](https://react-email-dnd-docs.vercel.app/docs/intro), the entire drag-and-drop system revolves around a single Canvas document definition—this package publishes that contract.
+Shared JSON schema types, Zod validators, and helper utilities that keep the `@react-email-dnd` **Editor** and **Renderer** in sync. As highlighted in the [docs overview](https://johanmic.github.io/react-email-dnd/docs/intro), the entire drag-and-drop system revolves around a single Canvas document definition—this package publishes that contract.
 
 ## What lives here?
 
@@ -16,7 +16,7 @@ pnpm add @react-email-dnd/shared
 npm install @react-email-dnd/shared
 ```
 
-Bring it in alongside the editor and renderer packages when following the [Getting Started guide](https://react-email-dnd-docs.vercel.app/docs/getting-started).
+Bring it in alongside the editor and renderer packages when following the [Getting Started guide](https://johanmic.github.io/react-email-dnd/docs/getting-started).
 
 ## Basic usage
 

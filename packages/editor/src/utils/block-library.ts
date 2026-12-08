@@ -1,7 +1,6 @@
 import type {
   BlockDefinition,
   CanvasContentBlock,
-  CustomBlockDefinition,
   CustomBlockProps,
 } from '@react-email-dnd/shared';
 

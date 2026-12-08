@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "target": "ES2019",
+    "target": "ES2020",
     "module": "ESNext",
     "lib": ["DOM", "DOM.Iterable", "ES2020"],
     "moduleResolution": "Node",
@@ -18,7 +18,7 @@
       "@react-email-dnd/renderer": ["../renderer/src/index.ts"],
       "@react-email-dnd/renderer/*": ["../renderer/src/*"]
     },
-    "types": ["react", "react-dom", "vitest/globals", "@testing-library/jest-dom"]
+    "types": ["node", "react", "react-dom", "vitest/globals", "@testing-library/jest-dom"]
   },
   "include": ["src/**/*.ts", "src/**/*.tsx", "tests/**/*.ts", "tests/**/*.tsx", "tsup.config.ts", "vitest.config.ts"],
   "exclude": ["dist", "node_modules"]

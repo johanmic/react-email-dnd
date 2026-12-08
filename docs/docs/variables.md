@@ -19,7 +19,7 @@ placeholders safe and discoverable.
 These cues ensure template authors always know which variables still need
 values.
 
-<img src="/img/variables.png" alt="Variable validation in the editor" width="300" />
+<img src={require("@site/static/img/variables.png").default} alt="Variable validation in the editor" width="300" />
 
 ## Rendering With Variables
 

@@ -152,30 +152,25 @@ function ReactEmailGridVisual() {
 
   return (
     <div className="relative mx-auto max-w-lg p-8">
-      <div className="grid grid-cols-2 gap-4 opacity-90 sm:grid-cols-3 transform perspective-1000 rotate-x-12 rotate-z-2">
-        {components.map((comp, i) => (
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
+        {components.map((comp) => (
           <a
             href={comp.link}
             target="_blank"
             rel="noreferrer"
             key={comp.name}
-            className="group relative flex flex-col items-center justify-center gap-3 rounded-xl border border-white/10 bg-[#1e1e1e] p-6 shadow-xl transition-all duration-500 hover:-translate-y-2 hover:border-primary hover:bg-[#1e1e1e] hover:shadow-2xl hover:shadow-primary/20"
-            style={{ transitionDelay: `${i * 50}ms` }}
+            className="group relative flex flex-col items-center justify-center gap-3 rounded-xl border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:border-primary/60"
           >
-            {/* Glow effect */}
-            <div className="absolute -inset-px rounded-xl bg-linear-to-br from-primary/20 to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
 
-            <div className="relative flex h-12 w-12 items-center justify-center rounded-lg bg-white/5 text-primary transition-transform group-hover:scale-110 group-hover:bg-primary/10">
+            <div className="relative flex h-12 w-12 items-center justify-center rounded-lg bg-white/5 text-primary">
               <i className={clsx(comp.icon, "text-2xl")} />
             </div>
-            <span className="relative font-mono text-xs font-medium text-white/60 transition-colors group-hover:text-primary">
+            <span className="relative whitespace-nowrap font-mono text-xs font-medium text-white/60 transition-colors group-hover:text-primary">
               {`<${comp.name} />`}
             </span>
           </a>
         ))}
       </div>
-      {/* Decorative background elements */}
-      <div className="absolute inset-0 -z-10 bg-linear-to-tr from-purple-500/10 via-transparent to-primary/10 blur-3xl" />
     </div>
   )
 }
@@ -237,7 +232,7 @@ function CustomComponentVisual() {
     <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-6 sm:flex-row sm:gap-8">
       {/* Code Side */}
       <div className="group relative w-full flex-1">
-        <div className="absolute -inset-0.5 rounded-lg bg-linear-to-r from-blue-600 to-cyan-600 blur opacity-20 transition duration-1000 group-hover:opacity-40" />
+        <div className="absolute -inset-0.5 rounded-lg bg-linear-to-r from-blue-600 to-cyan-600 blur opacity-10" />
         <div className="relative rounded-lg border border-white/10 bg-[#1e1e1e] p-5 shadow-2xl">
           <div className="mb-3 flex items-center justify-between border-b border-white/5 pb-2">
             <span className="font-mono text-[10px] text-white/40">
@@ -349,13 +344,12 @@ function LiveEditorPreview() {
 function Header() {
   return (
     <header className="relative bg-[#0d0d0d] py-24 lg:py-32" data-theme="dark">
-      <div className="pointer-events-none absolute left-1/2 top-0 h-[600px] w-[1000px] -translate-x-1/2 rounded-full bg-purple-500/20 opacity-50 blur-[120px] mix-blend-screen" />
-      <div className="pointer-events-none absolute bottom-0 left-1/4 h-[600px] w-[800px] rounded-full bg-primary/10 opacity-30 blur-[100px]" />
+      <div className="pointer-events-none absolute left-1/2 top-0 h-[500px] w-[900px] -translate-x-1/2 rounded-full bg-purple-500/10 opacity-40 blur-[120px]" />
 
       <div className="container relative z-10 mx-auto max-w-6xl px-4">
         <div className="flex flex-col items-center text-center">
-          <div className="mb-8 inline-flex cursor-default items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 transition-transform hover:scale-105 backdrop-blur-sm">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-green-400" />
+          <div className="mb-8 inline-flex cursor-default items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1">
+            <span className="h-2 w-2 rounded-full bg-green-400" />
             <span className="text-xs font-medium tracking-wide text-white/80">
               v{version} Beta Available
             </span>
@@ -373,11 +367,10 @@ function Header() {
             React Email. Build Transactional or Marketing emails with ease.
           </p>
 
-          <div className="w-full max-w-5xl perspective-1000">
-            <div className="relative h-[500px] w-full transform rounded-xl bg-[#111] shadow-2xl ring-1 ring-white/10 transition-transform duration-500 hover:rotate-x-1 md:h-[600px]">
+          <div className="relative w-full max-w-5xl">
+            <div className="relative h-[500px] w-full rounded-xl bg-[#111] shadow-2xl ring-1 ring-white/10 md:h-[600px]">
               <LiveEditorPreview />
             </div>
-            <div className="absolute -bottom-4 left-4 right-4 -z-10 h-24 bg-gradient-to-b from-purple-500/10 to-transparent blur-2xl" />
           </div>
         </div>
       </div>
@@ -432,16 +425,8 @@ function FeatureSection({
               <i className="ph-bold ph-arrow-right ml-2 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
-          <div className="w-full flex-1 perspective-1000">
-            <div
-              className={clsx(
-                "relative transform transition-all duration-700",
-                align === "left" ? "rotate-y-3" : "-rotate-y-3"
-              )}
-            >
-              <div className="absolute inset-0 -z-10 rounded-full bg-white/5 blur-[60px] opacity-20" />
-              {visual}
-            </div>
+          <div className="w-full flex-1">
+            <div className="relative">{visual}</div>
           </div>
         </div>
       </div>
@@ -534,7 +519,7 @@ function NpmPackages() {
               href={`https://www.npmjs.com/package/${pkg.name}`}
               target="_blank"
               rel="noreferrer"
-              className="group relative flex flex-col overflow-hidden rounded-2xl border text-primary! border-white/5 bg-white/5 p-8 transition-all hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:shadow-2xl hover:no-underline!"
+              className="group relative flex flex-col overflow-hidden rounded-2xl border text-primary! border-white/5 bg-white/5 p-8 transition-colors hover:border-white/20 hover:bg-white/10 hover:no-underline!"
             >
               <div className="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary! ring-1 ring-primary/20 group-hover:bg-primary/20 group-hover:text-primary!">
                 <i className={clsx(pkg.icon, "text-2xl")} />
@@ -554,8 +539,6 @@ function NpmPackages() {
                 {pkg.desc}
               </p>
 
-              {/* Shine effect */}
-              <div className="absolute inset-0 -translate-x-full bg-linear-to-r from-transparent via-white/5 to-transparent opacity-0 transition-all duration-500 group-hover:translate-x-full group-hover:opacity-100" />
             </a>
           ))}
         </div>
