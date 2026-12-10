@@ -2,7 +2,7 @@
   "name": "@react-email-dnd/renderer",
   "author": "Johan Mickelin",
   "license": "MIT",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Rendering utilities for react-email-dnd documents.",
   "keywords": [
     "react",

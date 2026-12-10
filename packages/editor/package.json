@@ -1,6 +1,6 @@
 {
   "name": "@react-email-dnd/editor",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Composable drag-and-drop primitives for email layout canvases in React.",
   "keywords": [
     "react",
